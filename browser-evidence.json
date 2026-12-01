@@ -1,0 +1,98 @@
+{
+  "revision": "4835fe71a59346605ac185e9efd3e53e660512e7",
+  "identity": {
+    "kind": "oidc",
+    "admin": true,
+    "features": {
+      "chat": true,
+      "config": true,
+      "core_sessions": false,
+      "operator_pages": true
+    },
+    "pairedTokenPresent": false
+  },
+  "deviceOptions": 2,
+  "settingsSurvivedReload": true,
+  "narrowLayout": [
+    {
+      "right": 356,
+      "width": 332,
+      "viewport": 390
+    },
+    {
+      "right": 201,
+      "width": 160,
+      "viewport": 390
+    },
+    {
+      "right": 214.84375,
+      "width": 173.84375,
+      "viewport": 390
+    },
+    {
+      "right": 356,
+      "width": 332,
+      "viewport": 390
+    },
+    {
+      "right": 37,
+      "width": 13,
+      "viewport": 390
+    },
+    {
+      "right": 356,
+      "width": 332,
+      "viewport": 390
+    },
+    {
+      "right": 356,
+      "width": 332,
+      "viewport": 390
+    },
+    {
+      "right": 356,
+      "width": 332,
+      "viewport": 390
+    },
+    {
+      "right": 37,
+      "width": 13,
+      "viewport": 390
+    },
+    {
+      "right": 356,
+      "width": 332,
+      "viewport": 390
+    },
+    {
+      "right": 356,
+      "width": 332,
+      "viewport": 390
+    },
+    {
+      "right": 356,
+      "width": 332,
+      "viewport": 390
+    },
+    {
+      "right": 37,
+      "width": 13,
+      "viewport": 390
+    }
+  ],
+  "viewports": [
+    {
+      "width": 1440,
+      "height": 1280
+    },
+    {
+      "width": 1440,
+      "height": 1080
+    },
+    {
+      "width": 390,
+      "height": 844
+    }
+  ],
+  "errors": []
+}
