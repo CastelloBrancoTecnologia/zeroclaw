@@ -1,0 +1,14 @@
+{
+  "errors": [],
+  "mutations": [
+    {
+      "name": "UNREADABLE_ALIAS",
+      "operation": "delete"
+    },
+    {
+      "name": "UNREADABLE_ALIAS",
+      "operation": "delete"
+    }
+  ],
+  "source": "pr-12408 full App and Config; mocked API catalog; synthetic aliases only"
+}
